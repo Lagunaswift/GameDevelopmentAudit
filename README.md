@@ -57,7 +57,7 @@ Each skill has two workflows: **design review** (for documents and discussions) 
 
 ## License
 
-[MIT](LICENSE)
+[Apache License 2.0](LICENSE). See also [NOTICE](NOTICE).
 
 ## For developers and AI agents
 
